@@ -8,8 +8,8 @@
 | 마니또 알고리즘 수행해서 마니또 정보 넣어주고, 값 가져오기 | 마니또 결과 화면 | /group/:groupidx/user/:userIdx | GET |
 
 
-
-
+#
+#
 ## Database ERD
 
 <img width="688" alt="KakaoTalk_20200607_014438116" src="https://user-images.githubusercontent.com/37949197/83949770-8cc0e500-a860-11ea-9776-fe3229eb5a42.png">
