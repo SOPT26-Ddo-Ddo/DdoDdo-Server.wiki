@@ -24,7 +24,7 @@
 	"pwd":"passwordddd",
 	"name":"김보배",
 	"gender":"남자",
-	"profileMsg:"고기먹읍시다 고기"
+	"profileMsg":"고기먹읍시다 고기"
 }
 
 ```
