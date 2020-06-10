@@ -4,7 +4,10 @@
 | GET | /group/:groupIdx | 그룹 조회하기 |
 | GET | /group/:groupIdx/in | 그룹 들어가기 |
 
-* groupIdx: 들어갈 group 번호
+* groupIdx는 특정 그룹 인덱스 값, 정수 값
+* ex) /group/1
+
+------
 
 # group
 ## Request
