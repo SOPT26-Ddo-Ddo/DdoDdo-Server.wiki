@@ -4,6 +4,7 @@
 | Post | /user/signin | 로그인 |
 | Get | /user/profile | 모든 프로필 조회 |
 | Get | /user/profile/:userId | 특정 프로필 조회 |
+
 *userId: 유저의 아이디
 
 #signup
