@@ -23,22 +23,50 @@
 {
     "status": 200,
     "success": true,
+    "message": "홈 데이터 조회 성공",
     "data": {
-        "idx": 1,
-        "name": "김보배",
-        "profileMsg": "저는 커피좋아해요 :)"
-        "groupOn" : [
+        "idx": 35,
+        "name": "안유경",
+        "profileMsg": "저는 커피좋아해요 :)",
+        "groupOn": [
             {
-            "name":"SOPT",
-            "name":"또또",
-            "name":"버디버디"
+                "groupIdx": 23,
+                "name": "DdoDdo솝커톤1",
+                "numPeople": 8,
+                "deadline": "2020-06-05T15:00:00.000Z",
+                "fix": 1,
+                "finish": 0,
+                "leader": 34
+            },
+            {
+                "groupIdx": 24,
+                "name": "DdoDdo솝커톤2",
+                "numPeople": 8,
+                "deadline": "2020-06-05T15:00:00.000Z",
+                "fix": 1,
+                "finish": 0,
+                "leader": 34
             }
         ],
-        "groupOff" : [
+        "groupOff": [
+,
             {
-            "name":"군대",
-            "name":"초등학교 5학년 6반",
-            "name":"새벽인데 배고픈 사람들 모임"
+                "groupIdx": 25,
+                "name": "DdoDdo솝커톤3",
+                "numPeople": 8,
+                "deadline": "2020-06-05T15:00:00.000Z",
+                "fix": 1,
+                "finish": 0,
+                "leader": 34
+            },
+            {
+                "groupIdx": 26,
+                "name": "DdoDdo솝커톤4",
+                "numPeople": 8,
+                "deadline": "2020-06-05T15:00:00.000Z",
+                "fix": 1,
+                "finish": 0,
+                "leader": 34
             }
         ]
     }
