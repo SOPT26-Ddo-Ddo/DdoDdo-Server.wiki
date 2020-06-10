@@ -5,7 +5,8 @@
 
 
 # home
-## Request Header
+## Request
+### Request Header
 
 ```json
 {
@@ -14,15 +15,15 @@
 }
 ```
 
-## Request Body
+### Request Body
 
 ```json
 None
 ```
 
-#### ㅤ
+ㅤ
 ## Response
-### < home Success >
+### Success
 ```
 {
     "status": 200,
@@ -79,8 +80,8 @@ None
 -----
 # token
 
-### Request
-## Request Header
+## Request
+### Request Header
 
 ```json
 {
@@ -88,17 +89,14 @@ None
 }
 ```
 
-## Request Body
+### Request Body
 
 ```json
 None
 ```
 
-#### ㅤ
 ## Response
-
-
-### < token Success >
+### Success
 ```json
 {
     "status": 200,
