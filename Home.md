@@ -1,23 +1,25 @@
-
 |메소드 | 경로 | 설명 |
 |------------| -------|-----------|
 | GET | /home | 홈 화면 |
-| GET | /token | 토큰 부여 |
 
+### Request
+## Request Header
 
-## Response
-### < token Success >
 ```json
 {
-    "status": 200,
-    "success": true,
-    "message": "ok",
-    "data": {
-       "token":"yJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjEsIm5hbWUiOiLquYDrs7TrsLAiLCJwcm9maWxlTXNnIjoi7KCA64qUIOy7pO2UvOyiiyVhO2VtOyalCA6KSIsImlhdCI6MTU5MTQ2NTA1NSwiZXhwIjoxNTkxNDY4NjU1LCJpc3MiOiJib2JhZSJ9.Rri7RMV79amedSOVwFa3GcTTrhshHK4yGUhP1BE9_ug"
-    }
+    "Content-Type": "application/json",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9 ...",
 }
 ```
 
+## Request Body
+
+```json
+None
+```
+
+#### ㅤ
+## Response
 ### < home Success >
 ```
 {
@@ -72,3 +74,39 @@
     }
 }
 ```
+-------
+|메소드 | 경로 | 설명 |
+|------------| -------|-----------|
+| GET | /token| 홈 화면 |
+
+### Request
+## Request Header
+
+```json
+{
+    "Content-Type": "application/json",
+}
+```
+
+## Request Body
+
+```json
+None
+```
+
+#### ㅤ
+## Response
+
+
+### < token Success >
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "ok",
+    "data": {
+      "token":"yJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjEsIm5hbWUiOiLquYDrs7TrsLAiLCJwcm9maWxlTXNnIjoi7KCA64qUIOy7pO2UvOyiiyVhO2VtOyalCA6KSIsImlhdCI6MTU5MTQ2NTA1NSwiZXhwIjoxNTkxNDY4NjU1LCJpc3MiOiJib2JhZSJ9.Rri7RMV79amedSOVwFa3GcTTrhshHK4yGUhP1BE9_ug"
+    }
+}
+```
+
