@@ -33,6 +33,7 @@ None
         "idx": 35,
         "name": "안유경",
         "profileMsg": "저는 커피좋아해요 :)",
+        "profileImg": "https://~.amazonaws.com/~.png",
         "groupOn": [
             {
                 "groupIdx": 23,
