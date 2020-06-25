@@ -11,7 +11,7 @@
 ## Request Body
 [form-data]
 
-```json
+```
 {
 	"id":"sopt1122",
 	"pwd":"passwordddd",
