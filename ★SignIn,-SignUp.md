@@ -8,15 +8,8 @@
 *userId: 유저의 아이디
 -------
 # signup
-## Request Header
-
-```json
-{
-    "Content-Type": "application/json",
-}
-```
-
 ## Request Body
+[form-data]
 
 ```json
 {
@@ -24,7 +17,9 @@
 	"pwd":"passwordddd",
 	"name":"김보배",
 	"gender":"남자",
-	"profileMsg":"고기먹읍시다 고기"
+	"profileMsg":"고기먹읍시다 고기",
+        "profileImg": image-file
+
 }
 
 ```
