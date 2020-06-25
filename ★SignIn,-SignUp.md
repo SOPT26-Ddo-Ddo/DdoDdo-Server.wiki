@@ -19,9 +19,7 @@
 	"gender":"남자",
 	"profileMsg":"고기먹읍시다 고기",
         "profileImg": image-file
-
 }
-
 ```
 
 #### ㅤ
@@ -74,7 +72,7 @@
 -------
 
 
-# profile
+# profile [GET]
 ## Request Header
 
 ```json
@@ -128,6 +126,41 @@ None
             }, ....
         ]
     }
+}
+```
+-------
+
+# profile [POST]
+## Request Header
+
+```json
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5ckbiNAyZ8ILw",
+}
+```
+
+## Request Body
+[form-data]
+```
+profileImg: image-file
+```
+
+#### ㅤ
+## Response
+### Success
+```
+{
+    "status": 200,
+    "success": true,
+    "message": "프로필 이미지 업데이트 성공",
+    "data": [
+        {
+            "id": "gfdsasadg",
+            "name": "이예슬",
+            "profileMsg": "아요 예쓸임다~",
+            "profileImg": "https://~.amazonaws.com/~.png"
+        }
+    ]
 }
 ```
 -------
